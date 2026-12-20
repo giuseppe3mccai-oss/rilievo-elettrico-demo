@@ -1,0 +1,17 @@
+{
+  "name": "Ass_AI_Elettric v3.23",
+  "short_name": "Ass_AI_Elettric",
+  "start_url": "./Ass_AI_Elettric_v3_23.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f5",
+  "theme_color": "#155c64",
+  "icons": [
+    {
+      "src": "./Ass_AI_Elettric_icon_v3_7.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
